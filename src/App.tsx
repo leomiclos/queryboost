@@ -132,15 +132,19 @@ export default function App() {
       <div className="container">
         <h1 className="title">Gerador de Query para o LinkedIn</h1>
         <p className="subtitle">
-          Crie uma busca precisa preenchendo os campos abaixo. Depois é só copiar
-          e colar no LinkedIn!
+          Crie uma busca precisa preenchendo os campos abaixo. Depois é só
+          copiar e colar no LinkedIn!
         </p>
         <p className="subtitle">
-          Para otimizar sua busca, navegue na opção "Publicações" e filtre por "Mais Recentes".
+          Para otimizar sua busca, navegue na opção "Publicações" e filtre por
+          "Mais Recentes".
         </p>
         <div className="form-group">
           <label>Cargo/Vaga</label>
-          <select value={jobTitle} onChange={(e) => setJobTitle(e.target.value)}>
+          <select
+            value={jobTitle}
+            onChange={(e) => setJobTitle(e.target.value)}
+          >
             <option value="">Selecione um cargo...</option>
             {JOB_TITLE_OPTIONS.map((opt) => (
               <option key={opt} value={opt}>
@@ -177,7 +181,10 @@ export default function App() {
               {technologies.map((tech) => (
                 <div key={tech} className="tech-tag">
                   {tech}
-                  <button onClick={() => removeTech(tech)} className="remove-tag">
+                  <button
+                    onClick={() => removeTech(tech)}
+                    className="remove-tag"
+                  >
                     x
                   </button>
                 </div>
@@ -187,7 +194,10 @@ export default function App() {
         </div>
         <div className="form-group">
           <label>Local</label>
-          <select value={location} onChange={(e) => setLocation(e.target.value)}>
+          <select
+            value={location}
+            onChange={(e) => setLocation(e.target.value)}
+          >
             <option value="">Selecione um local...</option>
             {LOCATION_OPTIONS.map((opt) => (
               <option key={opt} value={opt}>
@@ -229,11 +239,12 @@ export default function App() {
           </div>
         )}
       </div>
-      <style jsx>{`
-      body{
-      display: flex;
-      justify-content: center;
-      },
+      <style>{`
+        body {
+          display: flex;
+          justify-content: center;
+        }
+        ,
         .app-container {
           min-height: 100vh;
           display: flex;
@@ -242,12 +253,13 @@ export default function App() {
           padding: 20px;
           background-color: #f0f2f5; /* Um fundo neutro para centralizar o conteúdo */
         }
-        
+
         .container {
           max-width: 600px;
           width: 100%;
           padding: 24px;
-          font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+          font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+            "Helvetica Neue", Arial, sans-serif;
           background-color: #f7f9fc;
           border-radius: 12px;
           box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
@@ -446,6 +458,6 @@ export default function App() {
           word-break: break-all;
         }
       `}</style>
-      </div>
+    </div>
   );
 }
